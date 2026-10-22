@@ -54,7 +54,7 @@ A lightweight, free Telegram bot that counts **vouches** in a Telegram channel a
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/waynedsz/vouchBot.git
+git clone https://github.com/wdszn/vouchBot.git
 cd vouchBot
 ```
 
