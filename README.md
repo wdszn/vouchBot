@@ -155,7 +155,7 @@ python main.py
 
 ## 📜 License
 
-**WD Enterprises**
+**WD Enterprises** - licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
 
 ---
 
